@@ -1,11 +1,15 @@
 {
   "compilerOptions": {
-    "noEmit": true,
-    "target": "es5",
-    "moduleResolution": "node",
+    "target": "ES2025",
+    "lib": ["ES2025"],
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "verbatimModuleSyntax": true,
     "strict": true,
-    "esModuleInterop": true
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": ["vitest/globals"]
   },
-  "include": ["src"],
-  "exclude": ["node_modules"]
+  "include": ["src", "tsdown.config.ts", "vitest.config.ts"],
+  "exclude": ["node_modules", "dist"]
 }
