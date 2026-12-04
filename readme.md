@@ -20,6 +20,8 @@ First, you have to install the package:
 npm install @aboutbits/pagination
 ```
 
+The package is ESM-only and requires Node.js 26 or newer.
+
 Second, you can call the calculate function by passing the following information:
 
 - `page`: The current page
